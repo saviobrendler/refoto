@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Refoto · Editar foto</title>
+<meta name="description" content="Deixe foto de IA com cara de real, tire o fundo e o que você não quer da foto, e aplique filtros de filme. Grátis e 100% no seu aparelho.">
+<meta name="theme-color" content="#f3f3f6">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="preconnect" href="https://storage.googleapis.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/app.css">
+<link rel="stylesheet" href="assets/edit/editor.css">
+</head>
+<body class="app-ui">
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="appbar">
+  <a class="logo" href="./" aria-label="Refoto, início"><span class="logo-mark"><svg viewBox="0 0 24 24" fill="none"><path d="M4 12a8 8 0 1 0 2.3-5.6" stroke="#ff5a2c" stroke-width="2.6" stroke-linecap="round"/><path d="M4 4v4.5h4.5" stroke="#ff5a2c" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="2.6" fill="#fff"/></svg></span>Refoto</a>
+  <nav class="toolnav" aria-label="Ferramentas"><a href="app.html#editar" data-nav="edit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19L15 9"/><path d="M15 3.5l.9 2.1 2.1.9-2.1.9-.9 2.1-.9-2.1-2.1-.9 2.1-.9z"/><path d="M19.5 11l.5 1.2 1.2.5-1.2.5-.5 1.2-.5-1.2-1.2-.5 1.2-.5z"/></svg><span>Editar</span></a><a href="montar.html" data-nav="collage"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="9" rx="1.5"/><rect x="13" y="4" width="7" height="5" rx="1.5"/><rect x="13" y="11" width="7" height="9" rx="1.5"/><rect x="4" y="15" width="7" height="5" rx="1.5"/></svg><span>Colagem</span></a></nav>
+</header>
+
+<main id="conteudo" class="app">
+  <section id="hub" class="wrap hub" aria-labelledby="hubTitle">
+    <input type="file" id="editInput" class="sr-file" accept="image/*">
+    <h1 class="sr-only">Refoto: editar foto</h1>
+    <label class="open-card" id="hubDrop" for="editInput">
+      <span class="open-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="14" rx="3"/><circle cx="9" cy="10" r="1.7"/><path d="M20.5 15.5l-4.5-4.2-8 7.7"/></svg></span>
+      <span class="open-tx"><span class="open-h" id="hubTitle">Abra uma foto para editar</span><span class="open-s"><span class="only-touch">Toque para escolher na galeria</span><span class="only-mouse">Clique, arraste para cá ou cole com Ctrl+V</span></span></span>
+      <span class="open-btn" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+    </label>
+    <p class="hub-msg" id="hubMsg" role="status" aria-live="polite"></p>
+
+    <section class="hub-sec" id="recentSec" hidden aria-labelledby="recentH">
+      <div class="sec-head"><h2 id="recentH">Recentes</h2><button class="sec-link" type="button" id="recentClear">Limpar</button></div>
+      <div class="recents" id="recents"></div>
+    </section>
+
+    <section class="hub-sec" aria-labelledby="quickH">
+      <div class="sec-head"><h2 id="quickH">Comece por aqui</h2></div>
+      <div class="quick">
+        <button class="qcard" type="button" data-qtab="lab" data-action="auto"><span class="qi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 19.5L15 9"/><path d="M15.5 3.5l.9 2.1 2.1.9-2.1.9-.9 2.1-.9-2.1-2.1-.9 2.1-.9z"/><path d="M19.5 11.5l.5 1.2 1.2.5-1.2.5-.5 1.2-.5-1.2-1.2-.5 1.2-.5z"/></svg></span><span class="qt"><b>Melhorar</b><small>Luz e cor</small></span></button>
+        <button class="qcard" type="button" data-qtab="human" data-action="human"><span class="qi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.4"/><circle cx="8.5" cy="9.5" r=".9" fill="currentColor"/><circle cx="14.5" cy="8.5" r=".7" fill="currentColor"/><circle cx="11.5" cy="13.5" r=".9" fill="currentColor"/><circle cx="15.8" cy="14.5" r=".6" fill="currentColor"/><circle cx="8.6" cy="16" r=".6" fill="currentColor"/></svg></span><span class="qt"><b>Humanizar IA</b><small>Pele de foto real</small></span></button>
+        <button class="qcard" type="button" data-qtab="bg" data-action="removebg"><span class="qi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="3"/><path d="M6.5 19c.6-3 2.8-4.8 5.5-4.8s4.9 1.8 5.5 4.8"/><path d="M3.5 6v12M20.5 6v12" stroke-dasharray="1.5 2.5"/></svg></span><span class="qt"><b>Tirar fundo</b><small>Automático</small></span></button>
+        <button class="qcard" type="button" data-qtab="erase"><span class="qi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4.5l5 5-8.5 8.5H6.5l-2.5-2.5a1.5 1.5 0 0 1 0-2.1z"/><path d="M9 9.5l5 5M12 18h8"/></svg></span><span class="qt"><b>Apagar objeto</b><small>Borracha mágica</small></span></button>
+        <button class="qcard" type="button" data-qtab="filter"><span class="qi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="9.5" r="5.5"/><circle cx="15" cy="9.5" r="5.5"/><circle cx="12" cy="15" r="5.5"/></svg></span><span class="qt"><b>Filtros</b><small>15 de filme</small></span></button>
+        <a class="qcard" href="montar.html"><span class="qi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="7" height="9" rx="1.5"/><rect x="13" y="4" width="7" height="5" rx="1.5"/><rect x="13" y="11" width="7" height="9" rx="1.5"/><rect x="4" y="15" width="7" height="5" rx="1.5"/></svg></span><span class="qt"><b>Colagem</b><small>Modelos e texto</small></span></a>
+      </div>
+    </section>
+
+    <p class="hub-foot"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2.5" stroke="currentColor" stroke-width="2"/><path d="M8 10V7.5a4 4 0 0 1 8 0V10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Tudo acontece no seu aparelho. Nenhuma foto é enviada.</p>
+  </section>
+</main>
+
+<nav class="tabbar" aria-label="Navegação"><a href="app.html#editar" data-nav="edit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5L12 4l8 6.5V19a1.5 1.5 0 0 1-1.5 1.5H15v-6H9v6H5.5A1.5 1.5 0 0 1 4 19z"/></svg><span>Início</span></a><a class="tab-cam" href="app.html#abrir" data-open aria-label="Abrir foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></a><a href="montar.html" data-nav="collage"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="9" rx="1.5"/><rect x="13" y="4" width="7" height="5" rx="1.5"/><rect x="13" y="11" width="7" height="9" rx="1.5"/><rect x="4" y="15" width="7" height="5" rx="1.5"/></svg><span>Colagem</span></a></nav>
+<script src="assets/shell.js"></script>
+<script type="module" src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Refoto: foto de IA com cara de foto real, de graça</title>
+<meta name="description" content="Tire a pele de borracha e o brilho falso de fotos feitas por IA, apague o que não devia estar na foto e troque o fundo. Grátis, sem cadastro, e as fotos nunca saem do seu aparelho.">
+<meta property="og:title" content="Refoto: foto de IA com cara de foto real, de graça">
+<meta property="og:description" content="Editor de fotos grátis, sem cadastro e 100% no seu aparelho: humanizar foto de IA, borracha mágica, tirar fundo e filtros de filme.">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#f3f3f6">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/landing.css">
+<script>try{if(localStorage.getItem('refoto:motion-paused')==='1')document.documentElement.classList.add('motion-paused')}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Refoto","applicationCategory":"PhotographyApplication","operatingSystem":"Qualquer navegador moderno","inLanguage":"pt-BR","offers":{"@type":"Offer","price":"0","priceCurrency":"BRL"},"description":"Editor de fotos no navegador: deixa foto de IA com cara de foto real, apaga objetos, troca o fundo e aplica filtros de filme. Grátis e sem enviar nada."}</script>
+</head>
+<body class="lp">
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="logo" href="./" aria-label="Refoto, início">
+      <span class="logo-mark"><svg viewBox="0 0 24 24" fill="none"><path d="M4 12a8 8 0 1 0 2.3-5.6" stroke="#ff5a2c" stroke-width="2.6" stroke-linecap="round"/><path d="M4 4v4.5h4.5" stroke="#ff5a2c" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="2.6" fill="#fff"/></svg></span>
+      Refoto
+    </a>
+    <nav class="nav-links" aria-label="Seções">
+      <a href="#humanizar">Humanizar</a>
+      <a href="#recursos">Recursos</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#perguntas">Perguntas</a>
+    </nav>
+    <a class="btn sm accent" href="app.html">Abrir o editor</a>
+  </div>
+</header>
+
+<main id="conteudo">
+  <!-- HERÓI -->
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">Editor de fotos · grátis</span>
+        <h1>Foto de IA com cara de foto real. <em>De graça.</em></h1>
+        <p class="lead">Tire a pele de borracha e o brilho falso de fotos feitas por IA, apague o que não devia estar na foto e troque o fundo. Tudo no seu celular, sem cadastro e sem enviar nada para ninguém.</p>
+        <div class="hero-cta">
+          <a class="btn accent" href="app.html">Abrir o editor</a>
+          <a class="btn ghost" href="#humanizar">Como o Humanizar funciona</a>
+        </div>
+        <div class="pills">
+          <span class="pill"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.2 4L19 7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Grátis, sem limite</span>
+          <span class="pill"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.2 4L19 7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Sem cadastro</span>
+          <span class="pill"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.2 4L19 7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>As fotos não saem do aparelho</span>
+        </div>
+      </div>
+
+      <!-- ilustração do editor: arraste para comparar -->
+      <div class="mock" role="img" aria-label="Ilustração do editor da Refoto: foto com antes e depois, régua de ajuste e ferramentas">
+        <div class="mock-top"><i class="mk-back"></i><span>paisagem</span><b>Baixar</b></div>
+        <div class="compare mock-photo" id="heroCompare" style="--pos:50%">
+          <div class="layer before"><div class="scene"></div></div>
+          <div class="layer after"><div class="scene film"></div></div>
+          <span class="tag l">Original</span><span class="tag r">Filme</span>
+          <div class="handle"></div>
+          <input type="range" min="0" max="100" value="50" aria-label="Comparar antes e depois">
+        </div>
+        <div class="mock-panel" aria-hidden="true">
+          <div class="mk-seg"><b>Luz</b><span>Cor</span><span>Efeitos</span></div>
+          <div class="mk-row"><span>Contraste</span><b>+18</b></div>
+          <div class="mk-ruler"><i></i></div>
+          <div class="mk-tools"><span></span><span class="on">+18</span><span></span><span></span><span></span></div>
+          <div class="mk-cats"><i class="on"></i><i></i><i></i><i></i><i></i></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Pele de borracha</span><span>Brilho de plástico</span><span>Granulado de IA</span><span>Gente ao fundo</span><span>Fundo sem graça</span><span>Foto lavada</span>
+      <span>Pele de borracha</span><span>Brilho de plástico</span><span>Granulado de IA</span><span>Gente ao fundo</span><span>Fundo sem graça</span><span>Foto lavada</span>
+    </div>
+  </div>
+
+  <!-- HUMANIZAR -->
+  <section class="section dark" id="humanizar">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Humanizar</span>
+        <h2>Aquele "jeito de IA" some. A foto continua sua.</h2>
+        <p>Foto gerada pelo ChatGPT, Gemini ou outra IA costuma entregar a mesma coisa: pele lisa demais, brilho molhado, granulado esquisito e cor de catálogo. Um toque em "Deixar com cara de foto real" resolve cada um desses pontos.</p>
+      </div>
+      <div class="hum-grid">
+        <article class="hum reveal"><span class="hum-n">1</span><h3>Tira o granulado e o brilho molhado</h3><p>As bolinhas brilhantes e os redemoinhos de "suor" que a IA desenha na pele saem. Contornos do rosto, sardas e barba ficam.</p></article>
+        <article class="hum reveal"><span class="hum-n">2</span><h3>Devolve poros de verdade</h3><p>Poros espalhados ao acaso e iluminados pela luz da própria foto, sem trama repetida no zoom. Se a pele já tem textura, quase nada muda.</p></article>
+        <article class="hum reveal"><span class="hum-n">3</span><h3>Cor, luz e lente de câmera</h3><p>Menos HDR, cor menos perfeita, um toque de lente e de ruído de sensor: o que uma câmera de celular registra de verdade.</p></article>
+      </div>
+      <p class="hum-note">É acabamento fotográfico: não corrige mãos ou dentes que a IA errou e não remove marcas d'água invisíveis de IA.</p>
+    </div>
+  </section>
+
+  <!-- RECURSOS -->
+  <section class="section" id="recursos">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Recursos</span>
+        <h2>O que um editor de fotos precisa. Sem o que sobra.</h2>
+      </div>
+      <div class="features">
+        <article class="feature big reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none"><rect x="5" y="10" width="14" height="10" rx="2.5" stroke="currentColor" stroke-width="2"/><path d="M8 10V7.5a4 4 0 0 1 8 0V10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div>
+          <h3>Privado de verdade: tudo acontece no seu aparelho</h3>
+          <p>Cada efeito roda dentro do navegador. As fotos não são enviadas, guardadas em servidor nem usadas para treinar nada. As recentes ficam só no seu aparelho, e você apaga quando quiser.</p>
+        </article>
+        <article class="feature reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none"><path d="M14.5 4.5l5 5-8.5 8.5H6.5l-2.5-2.5a1.5 1.5 0 0 1 0-2.1z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 18h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div>
+          <h3>Borracha mágica</h3>
+          <p>Pinte ou contorne o que deve sumir (gente ao fundo, fio, mancha) e a foto se completa com a textura do redor.</p>
+        </article>
+        <article class="feature reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="9" r="3" stroke="currentColor" stroke-width="2"/><path d="M6.5 19c.6-3 2.8-4.8 5.5-4.8s4.9 1.8 5.5 4.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M3.5 6v12M20.5 6v12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-dasharray="1.5 3"/></svg></div>
+          <h3>Tirar ou trocar o fundo</h3>
+          <p>Transparente (PNG), desfoque de retrato, cor ou outra foto. Com pincel para acertar cabelo e bordas.</p>
+        </article>
+        <article class="feature reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none"><circle cx="9" cy="9.5" r="5.5" stroke="currentColor" stroke-width="2"/><circle cx="15" cy="9.5" r="5.5" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="15" r="5.5" stroke="currentColor" stroke-width="2"/></svg></div>
+          <h3>15 filtros de filme</h3>
+          <p>Retrato 400, Diapositivo, Cinema, Noir e outros, escolhidos para serem bem diferentes entre si. Com intensidade.</p>
+        </article>
+        <article class="feature reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none"><path d="M4 7h9M17 7h3M4 17h3M11 17h9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="15" cy="7" r="2.2" stroke="currentColor" stroke-width="2"/><circle cx="9" cy="17" r="2.2" stroke="currentColor" stroke-width="2"/></svg></div>
+          <h3>Ajustes com régua</h3>
+          <p>Exposição, contraste, realces, sombras, cor por cor, tom de pele e efeitos de filme. Arraste a régua como num app de câmera.</p>
+        </article>
+        <article class="feature reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3.5c-4.5 0-7 3.3-7 7.4 0 5.1 3.6 9.6 7 9.6s7-4.5 7-9.6c0-4.1-2.5-7.4-7-7.4z" stroke="currentColor" stroke-width="2"/><path d="M9 14.5c1.6 1.4 4.4 1.4 6 0" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div>
+          <h3>Retoque que mantém os poros</h3>
+          <p>Suaviza manchas sem apagar a textura, clareia os olhos e branqueia os dentes. Sem cara de filtro.</p>
+        </article>
+        <article class="feature reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none"><path d="M6 3v13a2 2 0 0 0 2 2h13M3 6h13a2 2 0 0 1 2 2v13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div>
+          <h3>Cortar, texto e bordas</h3>
+          <p>Formatos para Instagram e Stories, endireitar, perspectiva, textos e molduras de filme.</p>
+        </article>
+        <article class="feature reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none"><rect x="4" y="4" width="7" height="9" rx="1.5" stroke="currentColor" stroke-width="2"/><rect x="13" y="4" width="7" height="5" rx="1.5" stroke="currentColor" stroke-width="2"/><rect x="13" y="11" width="7" height="9" rx="1.5" stroke="currentColor" stroke-width="2"/><rect x="4" y="15" width="7" height="5" rx="1.5" stroke="currentColor" stroke-width="2"/></svg></div>
+          <h3>Colagem</h3>
+          <p>Modelos de grade, modo livre, formas, texto e fundo colorido, prontos para o feed ou o story.</p>
+        </article>
+        <article class="feature reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none"><path d="M12 4v11m0 0l-4-4m4 4l4-4M5 19h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <h3>Resolução cheia, sem marca d'água</h3>
+          <p>Baixe no tamanho original, em JPG, PNG ou WebP. A foto é sua.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMO FUNCIONA -->
+  <section class="section" id="como-funciona" style="padding-top:20px">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Como funciona</span>
+        <h2>Abrir, tocar, baixar.</h2>
+        <p>Sem conta, sem fila em servidor, sem esperar e-mail.</p>
+      </div>
+      <div class="steps">
+        <article class="step reveal">
+          <div class="step-visual"><span class="step-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="14" rx="3"/><circle cx="9" cy="10" r="1.7"/><path d="M20.5 15.5l-4.5-4.2-8 7.7"/></svg></span></div>
+          <small>PASSO 1</small>
+          <h3>Abra a foto</h3>
+          <p>Da galeria do celular, arrastando para a página ou colando. As últimas ficam em "Recentes".</p>
+        </article>
+        <article class="step reveal">
+          <div class="step-visual"><span class="step-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 19.5L15 9"/><path d="M15.5 3.5l.9 2.1 2.1.9-2.1.9-.9 2.1-.9-2.1-2.1-.9 2.1-.9z"/><path d="M19.5 11.5l.5 1.2 1.2.5-1.2.5-.5 1.2-.5-1.2-1.2-.5 1.2-.5z"/></svg></span></div>
+          <small>PASSO 2</small>
+          <h3>Toque no que quer</h3>
+          <p>Humanizar, tirar fundo, apagar um objeto ou um filtro. Refine na régua se quiser; dá para desfazer tudo.</p>
+        </article>
+        <article class="step reveal">
+          <div class="step-visual"><span class="step-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/></svg></span></div>
+          <small>PASSO 3</small>
+          <h3>Baixe</h3>
+          <p>Em resolução cheia, sem marca d'água. Segure na foto para comparar com o original antes.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPARAR -->
+  <section class="section" id="comparar" style="padding-top:20px">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Comparar</span>
+        <h2>Por que pagar por semana?</h2>
+        <p>Comparação com o modelo típico dos apps de edição por assinatura.</p>
+      </div>
+      <div class="table-wrap reveal">
+        <table class="cmp">
+          <thead><tr><th></th><th class="us">Refoto</th><th>Apps por assinatura</th></tr></thead>
+          <tbody>
+            <tr><td>Preço</td><td class="us">Grátis, sempre</td><td class="them">De US$ 4,99 a 9,99 por semana</td></tr>
+            <tr><td>Cadastro</td><td class="us">Não precisa</td><td class="them">E-mail e senha</td></tr>
+            <tr><td>Para onde vão suas fotos</td><td class="us">Para lugar nenhum</td><td class="them">Servidores da empresa</td></tr>
+            <tr><td>Marca d'água</td><td class="us">Nunca</td><td class="them">No plano grátis</td></tr>
+            <tr><td>Rastreamento de anúncios</td><td class="us">Nenhum</td><td class="them">Pixels de várias redes</td></tr>
+            <tr><td>Humanizar foto de IA</td><td class="us">Incluso</td><td class="them">Raro, quase sempre pago</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- PERGUNTAS -->
+  <section class="section" id="perguntas" style="padding-top:40px">
+    <div class="wrap">
+      <div class="section-head center">
+        <span class="eyebrow">Perguntas frequentes</span>
+        <h2>Suas dúvidas, respondidas.</h2>
+      </div>
+      <div class="faq">
+        <details open><summary>É grátis mesmo? Qual é a pegadinha?</summary><p>Não tem pegadinha. Todo o processamento acontece no seu navegador. Não existe servidor processando sua foto, então não existe custo para repassar. Sem anúncios, sem pixels de rastreamento, sem conta.</p></details>
+        <details><summary>Funciona com foto do ChatGPT, Gemini ou Midjourney?</summary><p>Funciona com qualquer foto. O Humanizar foi feito justamente para os defeitos típicos dessas IAs: pele de borracha, granulado, brilho molhado e cor de catálogo. Em foto real ele age pouco, porque a pele já tem textura.</p></details>
+        <details><summary>Ele esconde que a foto foi feita por IA?</summary><p>Não é esse o objetivo. É acabamento fotográfico: deixa a imagem com aparência de foto de câmera. Não remove marcas d'água invisíveis de IA e não corrige erros de estrutura, como mãos ou dentes errados. Para isso, gere a imagem de novo.</p></details>
+        <details><summary>Minhas fotos são enviadas para algum lugar?</summary><p>Não. Elas são abertas e editadas dentro do seu navegador. As fotos recentes ficam guardadas só no seu aparelho, e o botão "Limpar" apaga todas.</p></details>
+        <details><summary>A borracha mágica funciona em qualquer coisa?</summary><p>Ela completa o buraco com a textura do redor da própria foto. Fica muito boa em céu, parede, chão, grama e pele, e pior em áreas cheias de detalhe, como texto ou multidão.</p></details>
+        <details><summary>Funciona no celular?</summary><p>Foi feito primeiro para o celular: iPhone (Safari) e Android (Chrome), além de computador. No iPhone, se uma foto HEIC não abrir, exporte como JPG.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-final">
+    <div class="wrap">
+      <h2>Sua foto, com cara de foto.</h2>
+      <p>Grátis, sem cadastro e sem enviar nada para ninguém.</p>
+      <a class="btn accent" href="app.html">Abrir o editor</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="logo" style="font-size:18px">Refoto</span>
+    <span class="grow">Feito para editar fotos, não para vigiar quem tira.</span>
+    <button type="button" id="motionToggle">Pausar animações</button>
+    <span>© <span id="year"></span></span>
+  </div>
+</footer>
+
+<script type="module" src="assets/landing.js"></script>
+</body>
+</html>

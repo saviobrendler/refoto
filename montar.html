@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Refoto · Colagem</title>
+<meta name="description" content="Monte colagens com modelos, cores, formas e texto. Grátis e no seu aparelho.">
+<meta name="theme-color" content="#f3f3f6">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/app.css">
+<link rel="stylesheet" href="assets/tools.css">
+<link rel="stylesheet" href="assets/edit/editor.css">
+</head>
+<body class="app-ui">
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="appbar">
+  <a class="logo" href="./" aria-label="Refoto, início"><span class="logo-mark"><svg viewBox="0 0 24 24" fill="none"><path d="M4 12a8 8 0 1 0 2.3-5.6" stroke="#ff5a2c" stroke-width="2.6" stroke-linecap="round"/><path d="M4 4v4.5h4.5" stroke="#ff5a2c" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="2.6" fill="#fff"/></svg></span>Refoto</a>
+  <nav class="toolnav" aria-label="Ferramentas"><a href="app.html#editar" data-nav="edit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19L15 9"/><path d="M15 3.5l.9 2.1 2.1.9-2.1.9-.9 2.1-.9-2.1-2.1-.9 2.1-.9z"/><path d="M19.5 11l.5 1.2 1.2.5-1.2.5-.5 1.2-.5-1.2-1.2-.5 1.2-.5z"/></svg><span>Editar</span></a><a href="montar.html" data-nav="collage"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="9" rx="1.5"/><rect x="13" y="4" width="7" height="5" rx="1.5"/><rect x="13" y="11" width="7" height="9" rx="1.5"/><rect x="4" y="15" width="7" height="5" rx="1.5"/></svg><span>Colagem</span></a></nav>
+</header>
+
+<main id="conteudo" class="wrap tool">
+  <h1 class="sr-only">Colagem</h1>
+
+  <section id="collage" class="tool-grid">
+    <div class="stage"><canvas id="cCanvas" aria-label="Colagem"></canvas></div>
+    <aside class="side">
+      <h3>Fotos</h3>
+      <div class="row2"><label class="btn sm accent"><input type="file" id="cFiles" accept="image/*" multiple hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Adicionar fotos</label><span class="hint" id="cCount"></span></div>
+      <h3>Formato</h3>
+      <div class="opts" id="cAspect"></div>
+      <h3>Modelo</h3>
+      <div class="opts" id="cTemplates"></div>
+      <div class="sl"><span>Espaço entre fotos<output id="cGapO"></output></span><input type="range" id="cGap" min="0" max="60" value="16"></div>
+      <div class="sl"><span>Cantos arredondados<output id="cRadO"></output></span><input type="range" id="cRad" min="0" max="60" value="0"></div>
+      <h3>Fundo</h3>
+      <div class="swatch-row" id="cBg"></div>
+      <h3>Adicionar</h3>
+      <div class="row2"><button class="btn sm ghost" type="button" data-add="rect"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="6" width="16" height="12" rx="2"/></svg>Retângulo</button><button class="btn sm ghost" type="button" data-add="circle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="7.5"/></svg>Círculo</button><button class="btn sm ghost" type="button" data-add="tri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5l8 14H4z"/></svg>Triângulo</button><button class="btn sm ghost" type="button" data-add="text"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 7V5h14v2M12 5v14M9 19h6"/></svg>Texto</button></div>
+      <div id="cSel"></div>
+      <h3>Baixar</h3>
+      <div class="row2"><select id="cFmt" aria-label="Formato"><option value="jpg">JPG</option><option value="png">PNG</option></select><button class="btn sm accent" type="button" id="cSave">Baixar colagem</button></div>
+      <p class="busy-msg" id="cMsg" role="status" aria-live="polite">Adicione fotos para começar. Toque numa foto da colagem para ajustar, arraste para mover.</p>
+    </aside>
+  </section>
+
+</main>
+<nav class="tabbar" aria-label="Navegação"><a href="app.html#editar" data-nav="edit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5L12 4l8 6.5V19a1.5 1.5 0 0 1-1.5 1.5H15v-6H9v6H5.5A1.5 1.5 0 0 1 4 19z"/></svg><span>Início</span></a><a class="tab-cam" href="app.html#abrir" data-open aria-label="Abrir foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></a><a href="montar.html" data-nav="collage"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="9" rx="1.5"/><rect x="13" y="4" width="7" height="5" rx="1.5"/><rect x="13" y="11" width="7" height="9" rx="1.5"/><rect x="4" y="15" width="7" height="5" rx="1.5"/></svg><span>Colagem</span></a></nav>
+<script src="assets/shell.js"></script>
+<script type="module" src="assets/collage.js"></script>
+</body>
+</html>

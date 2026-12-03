@@ -1,0 +1,10 @@
+{
+  "name": "Refoto: foto de IA com cara de foto real",
+  "short_name": "Refoto",
+  "start_url": "./app.html",
+  "display": "standalone",
+  "background_color": "#f3f3f6",
+  "theme_color": "#f3f3f6",
+  "lang": "pt-BR",
+  "icons": [{ "src": "assets/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

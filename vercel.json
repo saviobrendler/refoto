@@ -1,0 +1,8 @@
+{
+  "redirects": [
+    { "source": "/camera.html", "destination": "/app.html", "permanent": false },
+    { "source": "/camera", "destination": "/app.html", "permanent": false },
+    { "source": "/video.html", "destination": "/app.html", "permanent": false },
+    { "source": "/video", "destination": "/app.html", "permanent": false }
+  ]
+}
